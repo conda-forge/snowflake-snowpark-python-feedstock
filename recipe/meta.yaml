@@ -1,5 +1,5 @@
 {% set name = "snowflake-snowpark-python" %}
-{% set version = "1.58.0" %}
+{% set version = "1.59.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 8ab9cef7c51140deee98518c7c290cd7aa16e16983dc2f31d465e62d38a8c201
+  sha256: 3e228575e199f682ac47b7f736efb6e03c774df5f2b8a5adeff0efa25903e086
 
 build:
   skip: true  # [py<38 or py>314]
